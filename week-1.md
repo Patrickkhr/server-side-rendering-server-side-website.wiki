@@ -36,13 +36,18 @@ TuMi Mundo heeft een app die ouders helpt met het tweetalig opvoeden van hun kin
 
 Een responsive website bouwen waar kinderen van 0-4 jaar audioverhalen kunnen luisteren als ondersteuning voor het ontwikkelen van een tweede taal naast hun moedertaal. Dit valt allemaal binnen een account waar de ouders toezicht op hebben. De audioverhalen en gegevens, zoals de titels en de tekst, zullen wij ophalen vanuit de database. Voor dit project is het de bedoeling dat wij ons richten op kinderen van 0-1 jaar, de focus bij deze kinderen ligt op het blootstellen van bepaalde/unieke klanken binnen de taal die zij willen leren, zodat zij deze klanken op jonge leeftijd meekrijgen.
 
-Doelstelling Meer aandacht voor het inzetten van tweetalige opvoeding als ontwikkelings- of leermethode voor baby’s of zeer jonge kinderen.
+### Doelstelling 
+Meer aandacht voor het inzetten van tweetalige opvoeding als ontwikkelings- of leermethode voor baby’s of zeer jonge kinderen.
 
-Oplevering Op 14 maart leveren wij individueel de eerste versie van een responsive website op, waar kinderen audio verhalen kunnen luisteren (evt. binnen een playlist) onder toezicht van een ouder. De website zullen wij bouwen volgens het gegeven design uit het figma bestand.
+### Oplevering 
+Op 14 maart leveren wij individueel de eerste versie van een responsive website op, waar kinderen audio verhalen kunnen luisteren (evt. binnen een playlist) onder toezicht van een ouder. De website zullen wij bouwen volgens het gegeven design uit het figma bestand.
 
-Randvoorwaarden We maken gebruik van Node.js, Express & EJS en zullen onze web applicatie baseren op het aangeleverde figma design.
+### Randvoorwaarden 
+We maken gebruik van Node.js, Express & EJS en zullen onze web applicatie baseren op het aangeleverde figma design.
 
-Doelgroep De doelgroep zijn ouders die hun kinderen (0-4 jaar) tweetalig willen opvoeden.
+### Doelgroep 
+
+De doelgroep zijn ouders die hun kinderen (0-4 jaar) tweetalig willen opvoeden.
 
 Met vriendelijke groet,
 
