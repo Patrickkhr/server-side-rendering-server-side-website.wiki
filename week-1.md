@@ -46,7 +46,7 @@ Doelgroep De doelgroep zijn ouders die hun kinderen (0-4 jaar) tweetalig willen 
 
 Met vriendelijke groet,
 
-Team TuMi Mundo, HvA Frontend Design and Development
+HvA Frontend Design and Development.
 
 Bronnen
 [Prototype design TuMi Mundo](https://www.figma.com/file/RDlD4etdXBvcOW9AAqueBz/TuMiMundo_FDND_Prototype?type=design&node-id=0-1&mode=design&t=NvjIgXrZ2n4fxpY1-0)
