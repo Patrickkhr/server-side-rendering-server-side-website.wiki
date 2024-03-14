@@ -48,6 +48,11 @@ Met vriendelijke groet,
 
 Team TuMi Mundo, HvA Frontend Design and Development
 
+Bronnen
+[Prototype design TuMi Mundo](https://www.figma.com/file/RDlD4etdXBvcOW9AAqueBz/TuMiMundo_FDND_Prototype?type=design&node-id=0-1&mode=design&t=NvjIgXrZ2n4fxpY1-0)
+[Voorbereiding briefing/debriefing](https://docs.google.com/document/d/1kPqwzdUCnDaqtGKmX5LsXkloFjhpzYPqu5Hwubnlc3I/edit)
+[Opdrachtomschrijving](https://github.com/fdnd-agency/tumi-mundo)
+
 
 
 # 2. Ontwerpen 🎨
