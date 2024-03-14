@@ -23,7 +23,7 @@ Vragen
 
 App die werkt die we kunnen bekijken om animaties te kunnen hergebruiken? Of zijn er al gemaakte animaties, zoals hover on button of illustratie animaties.
 
-##Debriefing
+## Debriefing
 TuMi Mundo contactgegevens
 
 Adresgegevens: [Plantage Kerklaan 22II, 1018 TB Amsterdam](https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c6099882412ba5:0xeea7ad0d9697b461?sa=X&ved=2ahUKEwiL8JWSpdqEAxWk1wIHHReKAi4Q4kB6BAg3EAA) Contactpersonen: Roy & Jaap ( [jaapvanwoudenberg@gmail.com](mailto:jaapvanboudenberg@gmail.com)) Projectduur: 4 maart 2024 t/m 14 maart 2024
