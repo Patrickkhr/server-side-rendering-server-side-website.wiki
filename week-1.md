@@ -70,3 +70,21 @@ Bronnen
 
 
 # 3. Bouwen ⚒
+
+### TuMi Mundo server routes
+
+``` ejs
+app.get('/lessons', function(request, response) {
+  Promise.all([
+  fetchJson('https://fdnd-agency.directus.app/items/tm_story'),
+  fetchJson('https://fdnd-agency.directus.app/items/tm_language'),
+  fetchJson('https://fdnd-agency.directus.app/items/tm_playlist'),
+  fetchJson('https://fdnd-agency.directus.app/items/tm_audio')]).then(([storyData, languageData, playlistData, audioData]) => {
+    response.render('lessons', {stories: storyData.data, 
+      language: languageData.data,
+      playlist: playlistData.data,
+      audio: audioData.data})
+  });
+})
+
+```
