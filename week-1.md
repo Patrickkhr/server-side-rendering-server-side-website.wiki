@@ -62,6 +62,9 @@ Bronnen
 
 # 2. Ontwerpen 🎨
 
+![image](https://github.com/Patrickkhr/server-side-rendering-server-side-website/assets/143999685/edae1e6e-7da6-460b-9018-de7dbeda180d)
+
+
 <img width="531" alt="image" src="https://github.com/Patrickkhr/server-side-rendering-server-side-website/assets/143999685/20d8ef2c-b1fe-470b-9b97-58def9c52be8">
 
 
